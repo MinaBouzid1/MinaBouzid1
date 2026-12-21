@@ -164,17 +164,6 @@ Bookings and payments secured by an Ethereum escrow, running on a Spring Boot mi
 ! 2027  Your company · PFE Engineering Intern (AI Software Engineering)   <-- next commit
 ```
 
-## `> now`
-
-<!-- Edit this block so it always matches what you are really working on. -->
-
-```yaml
-now:
-  building: "RAG evaluation harness and agent workflows"
-  learning: ["LangGraph", "MCP servers", "LLM observability"]
-  open_to:  "PFE 2027 · Tangier · Casablanca · Rabat"
-```
-
 
 
 ## `> ./contact --now`
