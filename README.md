@@ -175,15 +175,7 @@ now:
   open_to:  "PFE 2027 · Tangier · Casablanca · Rabat"
 ```
 
-## `> activity`
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MinaBouzid1/MinaBouzid1/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MinaBouzid1/MinaBouzid1/output/github-snake.svg" />
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/MinaBouzid1/MinaBouzid1/output/github-snake.svg" width="100%" />
-</picture>
-</div>
 
 ## `> ./contact --now`
 
